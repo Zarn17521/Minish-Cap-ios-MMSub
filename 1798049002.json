@@ -1,0 +1,94 @@
+{
+  "created" : 1798049002.650758,
+  "features" : {
+    "frameGeneration" : "experimental2x",
+    "guestExtensionJIT" : "existing",
+    "hostInProcessJIT" : "experimentalOptInUnverified",
+    "huskEmbeddedAOT" : "notIntegrated",
+    "sharedIdentityVault" : "implemented"
+  },
+  "guests" : [
+    {
+      "bundleID" : "org.localplay.albw",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "ALBW"
+    },
+    {
+      "bundleID" : "com.c12n.downloadmanager",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "Downloader"
+    },
+    {
+      "bundleID" : "org.nxnative.01001f5010dfa000",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "Pokémon Legends: Arceus"
+    },
+    {
+      "bundleID" : "com.frizzlem.sideinstaller",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "SideInstaller"
+    },
+    {
+      "bundleID" : "com.spotify.client",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "Spotify"
+    },
+    {
+      "bundleID" : "org.nxnative.01007ef00011e000",
+      "is32bit" : false,
+      "JITRequested" : false,
+      "name" : "The Legend of Zelda: Breath of the Wild"
+    }
+  ],
+  "host" : {
+    "availableMB" : 4026,
+    "guestSignedID" : "83K37AS24C.com.kdt.livecontainer.83K37AS24C",
+    "hostAddress" : false,
+    "hostMemory" : true,
+    "hostSignedID" : "83K37AS24C.com.kdt.livecontainer.83K37AS24C",
+    "physicalMB" : 5687,
+    "usedMB" : 69
+  },
+  "latestGuest" : {
+    "availableBytes" : 1689198680,
+    "availableReported" : 1,
+    "debuggerAttached" : false,
+    "executionMode" : "guestExtension",
+    "footprintBytes" : 2605768616,
+    "footprintReported" : 1,
+    "guest" : "org.nxnative.01007ef00011e000.app",
+    "increasedMemoryEntitlement" : true,
+    "minimumAvailableBytes" : 1492328536,
+    "peakFootprintBytes" : 2802638760,
+    "pid" : 12690,
+    "sampledAt" : 1798048657.248807,
+    "sampleIntervalSeconds" : 10,
+    "startedAt" : 1798047502.181133
+  },
+  "latestLauncherMemory" : {
+    "beforeHandoff" : {
+      "availableBytes" : 4222613640,
+      "availableReported" : 1,
+      "footprintBytes" : 72353656,
+      "footprintReported" : true,
+      "pid" : 12683
+    },
+    "beforeTrim" : {
+      "availableBytes" : 4222613640,
+      "availableReported" : 1,
+      "footprintBytes" : 72353656,
+      "footprintReported" : true,
+      "pid" : 12683
+    },
+    "pendingDecodes" : 0,
+    "sampledAt" : 1798048988.663341,
+    "schema" : 1
+  },
+  "schema" : 1,
+  "version" : "3.0.0"
+}
