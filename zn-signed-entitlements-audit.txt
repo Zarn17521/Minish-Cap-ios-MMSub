@@ -1,0 +1,1144 @@
+ZN'S LIBRARY — SIGNED ENTITLEMENTS AUDIT
+Commit: fe998d41746b4f860db585023c35991dfb1fe62e
+Runner: macOS
+Expected App Group: group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C
+Source requests, signed entitlements, profile authorization and signature integrity are checked separately.
+
+================================================================
+TARGET: Xcode archive / Main App
+BUNDLE: archive.xcarchive/Products/Applications/LiveContainer.app
+SOURCE ENTITLEMENTS: /Users/builder/clone/entitlements.xml
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C
+/Users/builder/clone/entitlements.xml: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "application-identifier" => "83K37AS24C.com.kdt.livecontainer.83K37AS24C"
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.developer.team-identifier" => "83K37AS24C"
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+
+================================================================
+TARGET: Xcode archive / LiveProcess.appex
+BUNDLE: archive.xcarchive/Products/Applications/LiveContainer.app/PlugIns/LiveProcess.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LiveProcess/LiveProcess.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LiveProcess
+/Users/builder/clone/LiveProcess/LiveProcess.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LiveProcess]: PASS (com.kdt.livecontainer.83K37AS24C.LiveProcess)
+
+================================================================
+TARGET: Xcode archive / LaunchAppExtension.appex
+BUNDLE: archive.xcarchive/Products/Applications/LiveContainer.app/PlugIns/LaunchAppExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LaunchAppExtension
+/Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LaunchAppExtension]: PASS (com.kdt.livecontainer.83K37AS24C.LaunchAppExtension)
+
+================================================================
+TARGET: Xcode archive / ShareExtension.appex
+BUNDLE: archive.xcarchive/Products/Applications/LiveContainer.app/PlugIns/ShareExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/ShareExtension/ShareExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.ShareExtension
+/Users/builder/clone/ShareExtension/ShareExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [ShareExtension]: PASS (com.kdt.livecontainer.83K37AS24C.ShareExtension)
+
+================================================================
+TARGET: Xcode archive / JITHelper.appex
+BUNDLE: archive.xcarchive/Products/Applications/LiveContainer.app/PlugIns/JITHelper.appex
+SOURCE ENTITLEMENTS: GENERATED/COPIED FROM SHARE EXTENSION ENTITLEMENTS
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.JITHelper
+SOURCE PLIST: NOT FOUND / GENERATED
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [JITHelper]: PASS (com.kdt.livecontainer.83K37AS24C.JITHelper)
+EXTENSION STATUS: LiveWidgetExtension NOT PRESENT in this artifact
+
+EXTRACTING PACKAGED IPA: LiveContainer.ipa
+
+================================================================
+TARGET: Packaged IPA: LiveContainer / Main App
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer/Payload/LiveContainer.app
+SOURCE ENTITLEMENTS: /Users/builder/clone/entitlements.xml
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C
+/Users/builder/clone/entitlements.xml: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "application-identifier" => "83K37AS24C.com.kdt.livecontainer.83K37AS24C"
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.developer.team-identifier" => "83K37AS24C"
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer / LiveProcess.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer/Payload/LiveContainer.app/PlugIns/LiveProcess.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LiveProcess/LiveProcess.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LiveProcess
+/Users/builder/clone/LiveProcess/LiveProcess.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LiveProcess]: PASS (com.kdt.livecontainer.83K37AS24C.LiveProcess)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer / LaunchAppExtension.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer/Payload/LiveContainer.app/PlugIns/LaunchAppExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LaunchAppExtension
+/Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LaunchAppExtension]: PASS (com.kdt.livecontainer.83K37AS24C.LaunchAppExtension)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer / ShareExtension.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer/Payload/LiveContainer.app/PlugIns/ShareExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/ShareExtension/ShareExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.ShareExtension
+/Users/builder/clone/ShareExtension/ShareExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [ShareExtension]: PASS (com.kdt.livecontainer.83K37AS24C.ShareExtension)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer / JITHelper.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer/Payload/LiveContainer.app/PlugIns/JITHelper.appex
+SOURCE ENTITLEMENTS: GENERATED/COPIED FROM SHARE EXTENSION ENTITLEMENTS
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.JITHelper
+SOURCE PLIST: NOT FOUND / GENERATED
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [JITHelper]: PASS (com.kdt.livecontainer.83K37AS24C.JITHelper)
+EXTENSION STATUS: LiveWidgetExtension NOT PRESENT in this artifact
+
+EXTRACTING PACKAGED IPA: LiveContainer+SideStore.ipa
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / Main App
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app
+SOURCE ENTITLEMENTS: /Users/builder/clone/entitlements.xml
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C
+/Users/builder/clone/entitlements.xml: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "application-identifier" => "83K37AS24C.com.kdt.livecontainer.83K37AS24C"
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.developer.team-identifier" => "83K37AS24C"
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / LiveProcess.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app/PlugIns/LiveProcess.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LiveProcess/LiveProcess.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LiveProcess
+/Users/builder/clone/LiveProcess/LiveProcess.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.developer.healthkit" => true
+  "com.apple.developer.healthkit.access" => [
+    0 => "health-records"
+  ]
+  "com.apple.developer.healthkit.background-delivery" => true
+  "com.apple.developer.kernel.increased-memory-limit" => true
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+  "keychain-access-groups" => [
+    0 => "83K37AS24C.com.kdt.livecontainer.shared"
+    1 => "83K37AS24C.com.kdt.livecontainer.shared.1"
+    2 => "83K37AS24C.com.kdt.livecontainer.shared.2"
+    3 => "83K37AS24C.com.kdt.livecontainer.shared.3"
+    4 => "83K37AS24C.com.kdt.livecontainer.shared.4"
+    5 => "83K37AS24C.com.kdt.livecontainer.shared.5"
+    6 => "83K37AS24C.com.kdt.livecontainer.shared.6"
+    7 => "83K37AS24C.com.kdt.livecontainer.shared.7"
+    8 => "83K37AS24C.com.kdt.livecontainer.shared.8"
+    9 => "83K37AS24C.com.kdt.livecontainer.shared.9"
+    10 => "83K37AS24C.com.kdt.livecontainer.shared.10"
+    11 => "83K37AS24C.com.kdt.livecontainer.shared.11"
+    12 => "83K37AS24C.com.kdt.livecontainer.shared.12"
+    13 => "83K37AS24C.com.kdt.livecontainer.shared.13"
+    14 => "83K37AS24C.com.kdt.livecontainer.shared.14"
+    15 => "83K37AS24C.com.kdt.livecontainer.shared.15"
+    16 => "83K37AS24C.com.kdt.livecontainer.shared.16"
+    17 => "83K37AS24C.com.kdt.livecontainer.shared.17"
+    18 => "83K37AS24C.com.kdt.livecontainer.shared.18"
+    19 => "83K37AS24C.com.kdt.livecontainer.shared.19"
+    20 => "83K37AS24C.com.kdt.livecontainer.shared.20"
+    21 => "83K37AS24C.com.kdt.livecontainer.shared.21"
+    22 => "83K37AS24C.com.kdt.livecontainer.shared.22"
+    23 => "83K37AS24C.com.kdt.livecontainer.shared.23"
+    24 => "83K37AS24C.com.kdt.livecontainer.shared.24"
+    25 => "83K37AS24C.com.kdt.livecontainer.shared.25"
+    26 => "83K37AS24C.com.kdt.livecontainer.shared.26"
+    27 => "83K37AS24C.com.kdt.livecontainer.shared.27"
+    28 => "83K37AS24C.com.kdt.livecontainer.shared.28"
+    29 => "83K37AS24C.com.kdt.livecontainer.shared.29"
+    30 => "83K37AS24C.com.kdt.livecontainer.shared.30"
+    31 => "83K37AS24C.com.kdt.livecontainer.shared.31"
+    32 => "83K37AS24C.com.kdt.livecontainer.shared.32"
+    33 => "83K37AS24C.com.kdt.livecontainer.shared.33"
+    34 => "83K37AS24C.com.kdt.livecontainer.shared.34"
+    35 => "83K37AS24C.com.kdt.livecontainer.shared.35"
+    36 => "83K37AS24C.com.kdt.livecontainer.shared.36"
+    37 => "83K37AS24C.com.kdt.livecontainer.shared.37"
+    38 => "83K37AS24C.com.kdt.livecontainer.shared.38"
+    39 => "83K37AS24C.com.kdt.livecontainer.shared.39"
+    40 => "83K37AS24C.com.kdt.livecontainer.shared.40"
+    41 => "83K37AS24C.com.kdt.livecontainer.shared.41"
+    42 => "83K37AS24C.com.kdt.livecontainer.shared.42"
+    43 => "83K37AS24C.com.kdt.livecontainer.shared.43"
+    44 => "83K37AS24C.com.kdt.livecontainer.shared.44"
+    45 => "83K37AS24C.com.kdt.livecontainer.shared.45"
+    46 => "83K37AS24C.com.kdt.livecontainer.shared.46"
+    47 => "83K37AS24C.com.kdt.livecontainer.shared.47"
+    48 => "83K37AS24C.com.kdt.livecontainer.shared.48"
+    49 => "83K37AS24C.com.kdt.livecontainer.shared.49"
+    50 => "83K37AS24C.com.kdt.livecontainer.shared.50"
+    51 => "83K37AS24C.com.kdt.livecontainer.shared.51"
+    52 => "83K37AS24C.com.kdt.livecontainer.shared.52"
+    53 => "83K37AS24C.com.kdt.livecontainer.shared.53"
+    54 => "83K37AS24C.com.kdt.livecontainer.shared.54"
+    55 => "83K37AS24C.com.kdt.livecontainer.shared.55"
+    56 => "83K37AS24C.com.kdt.livecontainer.shared.56"
+    57 => "83K37AS24C.com.kdt.livecontainer.shared.57"
+    58 => "83K37AS24C.com.kdt.livecontainer.shared.58"
+    59 => "83K37AS24C.com.kdt.livecontainer.shared.59"
+    60 => "83K37AS24C.com.kdt.livecontainer.shared.60"
+    61 => "83K37AS24C.com.kdt.livecontainer.shared.61"
+    62 => "83K37AS24C.com.kdt.livecontainer.shared.62"
+    63 => "83K37AS24C.com.kdt.livecontainer.shared.63"
+    64 => "83K37AS24C.com.kdt.livecontainer.shared.64"
+    65 => "83K37AS24C.com.kdt.livecontainer.shared.65"
+    66 => "83K37AS24C.com.kdt.livecontainer.shared.66"
+    67 => "83K37AS24C.com.kdt.livecontainer.shared.67"
+    68 => "83K37AS24C.com.kdt.livecontainer.shared.68"
+    69 => "83K37AS24C.com.kdt.livecontainer.shared.69"
+    70 => "83K37AS24C.com.kdt.livecontainer.shared.70"
+    71 => "83K37AS24C.com.kdt.livecontainer.shared.71"
+    72 => "83K37AS24C.com.kdt.livecontainer.shared.72"
+    73 => "83K37AS24C.com.kdt.livecontainer.shared.73"
+    74 => "83K37AS24C.com.kdt.livecontainer.shared.74"
+    75 => "83K37AS24C.com.kdt.livecontainer.shared.75"
+    76 => "83K37AS24C.com.kdt.livecontainer.shared.76"
+    77 => "83K37AS24C.com.kdt.livecontainer.shared.77"
+    78 => "83K37AS24C.com.kdt.livecontainer.shared.78"
+    79 => "83K37AS24C.com.kdt.livecontainer.shared.79"
+    80 => "83K37AS24C.com.kdt.livecontainer.shared.80"
+    81 => "83K37AS24C.com.kdt.livecontainer.shared.81"
+    82 => "83K37AS24C.com.kdt.livecontainer.shared.82"
+    83 => "83K37AS24C.com.kdt.livecontainer.shared.83"
+    84 => "83K37AS24C.com.kdt.livecontainer.shared.84"
+    85 => "83K37AS24C.com.kdt.livecontainer.shared.85"
+    86 => "83K37AS24C.com.kdt.livecontainer.shared.86"
+    87 => "83K37AS24C.com.kdt.livecontainer.shared.87"
+    88 => "83K37AS24C.com.kdt.livecontainer.shared.88"
+    89 => "83K37AS24C.com.kdt.livecontainer.shared.89"
+    90 => "83K37AS24C.com.kdt.livecontainer.shared.90"
+    91 => "83K37AS24C.com.kdt.livecontainer.shared.91"
+    92 => "83K37AS24C.com.kdt.livecontainer.shared.92"
+    93 => "83K37AS24C.com.kdt.livecontainer.shared.93"
+    94 => "83K37AS24C.com.kdt.livecontainer.shared.94"
+    95 => "83K37AS24C.com.kdt.livecontainer.shared.95"
+    96 => "83K37AS24C.com.kdt.livecontainer.shared.96"
+    97 => "83K37AS24C.com.kdt.livecontainer.shared.97"
+    98 => "83K37AS24C.com.kdt.livecontainer.shared.98"
+    99 => "83K37AS24C.com.kdt.livecontainer.shared.99"
+    100 => "83K37AS24C.com.kdt.livecontainer.shared.100"
+    101 => "83K37AS24C.com.kdt.livecontainer.shared.101"
+    102 => "83K37AS24C.com.kdt.livecontainer.shared.102"
+    103 => "83K37AS24C.com.kdt.livecontainer.shared.103"
+    104 => "83K37AS24C.com.kdt.livecontainer.shared.104"
+    105 => "83K37AS24C.com.kdt.livecontainer.shared.105"
+    106 => "83K37AS24C.com.kdt.livecontainer.shared.106"
+    107 => "83K37AS24C.com.kdt.livecontainer.shared.107"
+    108 => "83K37AS24C.com.kdt.livecontainer.shared.108"
+    109 => "83K37AS24C.com.kdt.livecontainer.shared.109"
+    110 => "83K37AS24C.com.kdt.livecontainer.shared.110"
+    111 => "83K37AS24C.com.kdt.livecontainer.shared.111"
+    112 => "83K37AS24C.com.kdt.livecontainer.shared.112"
+    113 => "83K37AS24C.com.kdt.livecontainer.shared.113"
+    114 => "83K37AS24C.com.kdt.livecontainer.shared.114"
+    115 => "83K37AS24C.com.kdt.livecontainer.shared.115"
+    116 => "83K37AS24C.com.kdt.livecontainer.shared.116"
+    117 => "83K37AS24C.com.kdt.livecontainer.shared.117"
+    118 => "83K37AS24C.com.kdt.livecontainer.shared.118"
+    119 => "83K37AS24C.com.kdt.livecontainer.shared.119"
+    120 => "83K37AS24C.com.kdt.livecontainer.shared.120"
+    121 => "83K37AS24C.com.kdt.livecontainer.shared.121"
+    122 => "83K37AS24C.com.kdt.livecontainer.shared.122"
+    123 => "83K37AS24C.com.kdt.livecontainer.shared.123"
+    124 => "83K37AS24C.com.kdt.livecontainer.shared.124"
+    125 => "83K37AS24C.com.kdt.livecontainer.shared.125"
+    126 => "83K37AS24C.com.kdt.livecontainer.shared.126"
+    127 => "83K37AS24C.com.kdt.livecontainer.shared.127"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LiveProcess]: PASS (com.kdt.livecontainer.83K37AS24C.LiveProcess)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / LaunchAppExtension.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app/PlugIns/LaunchAppExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LaunchAppExtension
+/Users/builder/clone/LaunchAppExtension/LaunchAppExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LaunchAppExtension]: PASS (com.kdt.livecontainer.83K37AS24C.LaunchAppExtension)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / ShareExtension.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app/PlugIns/ShareExtension.appex
+SOURCE ENTITLEMENTS: /Users/builder/clone/ShareExtension/ShareExtension.entitlements
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.ShareExtension
+/Users/builder/clone/ShareExtension/ShareExtension.entitlements: OK
+SOURCE PLIST: PASS
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [ShareExtension]: PASS (com.kdt.livecontainer.83K37AS24C.ShareExtension)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / JITHelper.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app/PlugIns/JITHelper.appex
+SOURCE ENTITLEMENTS: GENERATED/COPIED FROM SHARE EXTENSION ENTITLEMENTS
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.JITHelper
+SOURCE PLIST: NOT FOUND / GENERATED
+CODESIGN EXTRACTION: PASS
+{
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [JITHelper]: PASS (com.kdt.livecontainer.83K37AS24C.JITHelper)
+
+================================================================
+TARGET: Packaged IPA: LiveContainer+SideStore / LiveWidgetExtension.appex
+BUNDLE: /var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/zn-entitlements.gLHsP0/LiveContainer+SideStore/Payload/LiveContainer.app/PlugIns/LiveWidgetExtension.appex
+SOURCE ENTITLEMENTS: GENERATED FROM SIGNED HOST ENTITLEMENTS
+BUNDLE ID: com.kdt.livecontainer.83K37AS24C.LiveWidget
+SOURCE PLIST: NOT FOUND / GENERATED
+CODESIGN EXTRACTION: PASS
+{
+  "application-identifier" => "83K37AS24C.com.kdt.livecontainer.83K37AS24C.LiveWidget"
+  "com.apple.developer.team-identifier" => "83K37AS24C"
+  "com.apple.security.application-groups" => [
+    0 => "group.com.SideStore.SideStore.8U62H4VW84.83K37AS24C"
+  ]
+  "get-task-allow" => true
+}
+PASS: signed App Group exactly matches configured SideStore group
+PASS: Host and Extension App Groups match exactly
+CODESIGN VERIFY: PASS
+PROFILE STATUS: ABSENT — profile authorization NOT VERIFIED (may be ad-hoc/SideStore-signed)
+BUNDLE ID PREFIX CHECK [LiveWidgetExtension]: PASS (com.kdt.livecontainer.83K37AS24C.LiveWidget)
+
+AUDIT SUMMARY: FAILURES=0; NOT_VERIFIED=16
+- Missing embedded profiles are NOT VERIFIED, not PASS.
+- A profile CMS decode error, unauthorized entitlement, App Group mismatch or invalid code signature is FAIL.
+- Runtime memory behavior and entitlement authorization are separate checks.
+- In-process Guest code uses the Host process signature entitlements.
+REPORT PATH: /Users/builder/clone/zn-signed-entitlements-audit.txt
+FINAL RESULT: NO VALIDATION FAILURES; 16 item(s) remain NOT VERIFIED.
